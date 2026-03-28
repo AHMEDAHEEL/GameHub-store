@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameHub Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">GameHub Store</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="#checkout">Checkout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Upgrade Your Gaming Setup</h2>
+    <p>Shop simple and stylish gaming accessories.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <section id="products" class="products-section">
+    <h2>Our Products</h2>
+
+    <div class="products-container">
+      <div class="product-card">
+        <img src="images/mouse.jpg" alt="Gaming Mouse">
+        <h3>Gaming Mouse</h3>
+        <p>$25</p>
+        <button onclick="addToCart('Gaming Mouse', 25)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/keyboard.jpg" alt="Mechanical Keyboard">
+        <h3>Mechanical Keyboard</h3>
+        <p>$50</p>
+        <button onclick="addToCart('Mechanical Keyboard', 50)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/headset.jpg" alt="Gaming Headset">
+        <h3>Gaming Headset</h3>
+        <p>$40</p>
+        <button onclick="addToCart('Gaming Headset', 40)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/controller.jpg" alt="Game Controller">
+        <h3>Game Controller</h3>
+        <p>$35</p>
+        <button onclick="addToCart('Game Controller', 35)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/speakrs.jpg" alt="RGB Speaker">
+        <h3>RGB Speaker</h3>
+        <p>$45</p>
+        <button onclick="addToCart('RGB Speaker', 45)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/mouse pad.jpg" alt="Gaming Mouse Pad">
+        <h3>Gaming Mouse Pad</h3>
+        <p>$15</p>
+        <button onclick="addToCart('Gaming Mouse Pad', 15)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="cart" class="cart-section">
+    <h2>Shopping Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="total-price">Total: $0</p>
+  </section>
+
+  <section id="checkout" class="checkout-section">
+    <h2>Checkout</h2>
+    <form id="checkout-form">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Address" required>
+      <button type="submit">Place Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 GameHub Store. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <div id="notification" class="notification"></div>
+</body>
+</html>
